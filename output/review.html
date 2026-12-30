@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kelvin · Inbox review</title><style>
+:root{--ink:#19342e;--muted:#5a6d67;--line:#dce5df;--paper:#fff;--bg:#f3f6f2;--green:#28674e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:32px 20px 72px}header{border-bottom:1px solid var(--line);padding-bottom:22px}h1{font-size:32px;margin:0 0 8px;letter-spacing:-1px}h2{font-size:19px;margin:2px 0;font-weight:650;line-height:1.3}p{margin:9px 0}.muted,.meta{color:var(--muted);font-size:13px}
+.notice{border:1px solid #f0d6a0;background:#fff9e9;padding:12px;border-radius:8px;margin-top:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}.stat{border:1px solid var(--line);background:white;border-radius:10px;padding:14px}.stat strong{display:block;font-size:24px}.stat span{color:var(--muted);font-size:13px}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin:18px 0 12px}label{font-size:13px;font-weight:600;display:flex;flex-direction:column;gap:4px}input,select,textarea,button{font:inherit;color:var(--ink);border:1px solid #bfcfc5;border-radius:7px;background:white;padding:8px 10px}button{background:var(--green);color:white;border-color:var(--green);cursor:pointer}textarea{font-size:14px;resize:vertical;width:100%}
+.message{background:white;border:1px solid var(--line);border-radius:12px;padding:19px;margin:12px 0;box-shadow:0 2px 6px #263e2c08}.row-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.meta{margin:0}.pill{font-size:12px;font-weight:700;text-transform:uppercase;border-radius:20px;padding:5px 9px;white-space:nowrap}.urgent{background:#fbe6e4;color:#982d29}.high{background:#fff0d5;color:#875808}.normal{background:#e7f4ea;color:#296340}.non_support{background:#e9edf0;color:#50606d}
+.tags{display:flex;gap:8px;margin:11px 0;flex-wrap:wrap}.tags span{background:#eef3ee;padding:3px 8px;border-radius:5px;font-size:12px}details{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:12px 0;padding:8px 0}summary{cursor:pointer;font-size:13px;font-weight:650}.review-controls{display:grid;grid-template-columns:220px 1fr;gap:10px;margin-top:14px}[hidden]{display:none!important}
+@media(max-width:600px){main{padding:18px 12px}.stats{grid-template-columns:repeat(2,1fr)}.review-controls{grid-template-columns:1fr}h1{font-size:26px}}
+</style></head><body><main>
+<header><p class="meta">KELVIN HOME APPLIANCES · SUPPORT OPERATIONS</p><h1>Inbox review queue</h1><p class="muted">Historical replay · snapshot 2026-12-11T07:00:00+05:30</p>
+<div class="notice"><strong>Review only.</strong> Nothing is connected to a mailbox or sent. These are historical records, not live ticket facts. Verify current ticket state and sender ownership before using a draft. Open the original email in the inbox when reviewing.</div></header>
+<div class="stats"><div class="stat"><strong>24</strong><span>Messages processed</span></div><div class="stat"><strong>8</strong><span>Drafts for review</span></div><div class="stat"><strong>14</strong><span>Human review</span></div><div class="stat"><strong>2</strong><span>Route only</span></div></div>
+<div class="toolbar"><label>Disposition<select id="filter"><option value="all">All messages</option><option value="draft_review">Drafts for review</option><option value="human_review">Human review</option><option value="route_only">Route only</option></select></label><label>Priority<select id="priority"><option value="all">All priorities</option><option value="urgent">Urgent</option><option value="high">High</option><option value="normal">Normal</option><option value="non_support">Non-support</option></select></label><label>Search<input id="search" placeholder="ID, subject, route…"></label><button id="download" type="button">Export review decisions</button></div>
+<p class="muted" id="count">24 messages visible. Changes are local; export before closing the page. Do not enter sensitive information in review notes.</p>
+<section id="messages">
+<article class="message" data-id="m11" data-disposition="human_review" data-priority="urgent">
+  <div class="row-head"><div><p class="meta">m11 · 10:59:00+05:30 · Product safety / support lead</p><h2>Burning smell from the microwave</h2></div><span class="pill urgent">urgent</span></div>
+  <div class="tags"><span>product safety</span><span>human review</span></div>
+  <p><strong>Why:</strong> Possible appliance electrical/fire hazard; a routine status reply would be unsafe.</p>
+  <p><strong>Next step:</strong> Prioritize immediately; use the approved product-safety process. Verify the customer&#x27;s condition and appliance details before offering advice.</p>
+  <details><summary>Evidence and related messages</summary><p>No ticket details used or disclosed.</p><p><strong>Ticket reference:</strong> — · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 3.98 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m01" data-disposition="human_review" data-priority="high">
+  <div class="row-head"><div><p class="meta">m01 · 08:02:00+05:30 · Field service</p><h2>Where is my technician?</h2></div><span class="pill high">high</span></div>
+  <div class="tags"><span>dispatch check</span><span>human review</span></div>
+  <p><strong>Why:</strong> Customer is waiting for technician contact; recorded appointment is not a live arrival estimate.</p>
+  <p><strong>Next step:</strong> Check the live dispatch system or contact the assigned technician; respond with verified information.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40112 · scheduled · date: 2026-12-11 · slot: 10:00-13:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40112 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 1.03 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m03" data-disposition="human_review" data-priority="high">
+  <div class="row-head"><div><p class="meta">m03 · 08:31:00+05:30 · Support lead</p><h2>washing machine leaking AGAIN</h2></div><span class="pill high">high</span></div>
+  <div class="tags"><span>escalated complaint</span><span>human review</span></div>
+  <p><strong>Why:</strong> Repeated failure, strong dissatisfaction or explicit complaint escalation.</p>
+  <p><strong>Next step:</strong> Review service history and prior contacts, assign an owner and agree the next update; do not promise a resolution date.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-39877 · closed · date: 2026-12-04 · slot: 10:00-13:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-39877 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 1.52 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m07" data-disposition="human_review" data-priority="high">
+  <div class="row-head"><div><p class="meta">m07 · 09:41:00+05:30 · Field service / support</p><h2>Re: Where is my technician?</h2></div><span class="pill high">high</span></div>
+  <div class="tags"><span>possible follow up</span><span>human review</span></div>
+  <p><strong>Why:</strong> An earlier message mentions the same ticket or the email signals a follow-up. Customer/thread identity is not established.</p>
+  <p><strong>Next step:</strong> Review related messages and live dispatch status together; check sender/thread before merging or sending one coordinated response. Check the related message IDs before responding.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40112 · scheduled · date: 2026-12-11 · slot: 10:00-13:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40112 · <strong>Earlier mentions:</strong> m01</p><p class="muted">Snapshot age at email receipt: 2.68 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m08" data-disposition="human_review" data-priority="high">
+  <div class="row-head"><div><p class="meta">m08 · 10:02:00+05:30 · Privacy / warranty team</p><h2>[SENSITIVE SUBJECT WITHHELD]</h2></div><span class="pill high">high</span></div>
+  <div class="tags"><span>sensitive document</span><span>human review</span></div>
+  <p><strong>Why:</strong> Possible government ID or sensitive document; raw content is not reproduced in this output.</p>
+  <p><strong>Next step:</strong> Restrict access; confirm whether the document is necessary and use an approved secure collection channel.</p>
+  <details><summary>Evidence and related messages</summary><p>No ticket details used or disclosed.</p><p><strong>Ticket reference:</strong> SR-40141 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 3.03 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m15" data-disposition="human_review" data-priority="high">
+  <div class="row-head"><div><p class="meta">m15 · 12:22:00+05:30 · Support lead</p><h2>Re: Re: Where is my technician?</h2></div><span class="pill high">high</span></div>
+  <div class="tags"><span>escalated complaint</span><span>human review</span></div>
+  <p><strong>Why:</strong> Repeated failure, strong dissatisfaction or explicit complaint escalation.</p>
+  <p><strong>Next step:</strong> Review service history and prior contacts, assign an owner and agree the next update; do not promise a resolution date. Check the related message IDs before responding.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40112 · scheduled · date: 2026-12-11 · slot: 10:00-13:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40112 · <strong>Earlier mentions:</strong> m01, m07</p><p class="muted">Snapshot age at email receipt: 5.37 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m20" data-disposition="human_review" data-priority="high">
+  <div class="row-head"><div><p class="meta">m20 · 14:25:00+05:30 · Support lead / field-service investigations</p><h2>Wrong technician behaviour</h2></div><span class="pill high">high</span></div>
+  <div class="tags"><span>technician conduct</span><span>human review</span></div>
+  <p><strong>Why:</strong> Possible misconduct or unauthorized charge; ticket status does not resolve this complaint.</p>
+  <p><strong>Next step:</strong> Investigate the reported conduct and charges; do not claim a policy or refund without verification.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40093 · closed · date: 2026-12-10 · slot: 10:00-13:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40093 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 7.42 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m22" data-disposition="human_review" data-priority="high">
+  <div class="row-head"><div><p class="meta">m22 · 15:30:00+05:30 · Field service / support</p><h2>Status please</h2></div><span class="pill high">high</span></div>
+  <div class="tags"><span>possible follow up</span><span>human review</span></div>
+  <p><strong>Why:</strong> An earlier message mentions the same ticket or the email signals a follow-up. Customer/thread identity is not established.</p>
+  <p><strong>Next step:</strong> Review related messages and live dispatch status together; check sender/thread before merging or sending one coordinated response. Check the related message IDs before responding.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40099 · scheduled · date: 2026-12-12 · slot: 10:00-13:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40099 · <strong>Earlier mentions:</strong> m12</p><p class="muted">Snapshot age at email receipt: 8.5 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m02" data-disposition="human_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m02 · 08:15:00+05:30 · Orders / refunds</p><h2>Refund</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>refund request</span><span>human review</span></div>
+  <p><strong>Why:</strong> Service-ticket export does not contain order, returns or payment state.</p>
+  <p><strong>Next step:</strong> Verify the customer and order in the commerce/payment system; do not invent refund status or timing.</p>
+  <details><summary>Evidence and related messages</summary><p>No ticket details used or disclosed.</p><p><strong>Ticket reference:</strong> — · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 1.25 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m04" data-disposition="draft_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m04 · 08:47:00+05:30 · Field service</p><h2>technician kab aayega</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>routine status</span><span>draft review</span></div>
+  <p><strong>Why:</strong> Exact ticket match and allowlisted routine status intent.</p>
+  <p><strong>Next step:</strong> Check current assignment and verify requester before reviewing the draft; route to dispatch if still unassigned.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40130 · unassigned · date: — · slot: —<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40130 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 1.78 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <label>Suggested draft (edit locally)<textarea class="draft" rows="4">Namaste, Kelvin se sampark karne ke liye dhanyavaad. 11 Dec 2026, 07:00 +0530 ke service record ke mutabik SR-40130 par abhi technician assign nahi hua hai. Record mein visit ki date ya slot confirm nahi hai. Deri ke liye khed hai. Kelvin Support.</textarea></label>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m05" data-disposition="draft_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m05 · 09:05:00+05:30 · Customer support</p><h2>Status of my service request</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>routine status</span><span>draft review</span></div>
+  <p><strong>Why:</strong> Exact ticket match and allowlisted routine status intent.</p>
+  <p><strong>Next step:</strong> Verify sender-to-ticket ownership and current live status; edit or approve the draft in the actual support workflow.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40087 · scheduled · date: 2026-12-12 · slot: 14:00-17:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40087 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 2.08 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <label>Suggested draft (edit locally)<textarea class="draft" rows="4">Hello, thank you for contacting Kelvin. Our service record as of 11 Dec 2026, 07:00 +0530 shows that SR-40087 is scheduled for 12 Dec 2026, 14:00-17:00 IST. This is the recorded appointment window, not a live arrival confirmation. Kelvin Support.</textarea></label>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m09" data-disposition="draft_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m09 · 10:18:00+05:30 · Customer support</p><h2>When will my service happen</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>routine status</span><span>draft review</span></div>
+  <p><strong>Why:</strong> Exact ticket match and allowlisted routine status intent.</p>
+  <p><strong>Next step:</strong> Verify sender-to-ticket ownership and current live status; edit or approve the draft in the actual support workflow.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40155 · scheduled · date: 2026-12-15 · slot: 10:00-13:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40155 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 3.3 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <label>Suggested draft (edit locally)<textarea class="draft" rows="4">Hello, thank you for contacting Kelvin. Our service record as of 11 Dec 2026, 07:00 +0530 shows that SR-40155 is scheduled for 15 Dec 2026, 10:00-13:00 IST. This is the recorded appointment window, not a live arrival confirmation. Kelvin Support.</textarea></label>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m10" data-disposition="draft_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m10 · 10:33:00+05:30 · Customer support</p><h2>Status</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>routine status</span><span>draft review</span></div>
+  <p><strong>Why:</strong> Exact ticket match and allowlisted routine status intent.</p>
+  <p><strong>Next step:</strong> Verify sender-to-ticket ownership and current live status; edit or approve the draft in the actual support workflow.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40102 · awaiting_part · date: — · slot: —<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40102 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 3.55 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <label>Suggested draft (edit locally)<textarea class="draft" rows="4">Hello, thank you for contacting Kelvin. Our service record as of 11 Dec 2026, 07:00 +0530 shows that SR-40102 is awaiting a part. There is no confirmed visit date or time in this record. Kelvin Support.</textarea></label>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m12" data-disposition="draft_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m12 · 11:14:00+05:30 · Customer support</p><h2>Service request status</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>routine status</span><span>draft review</span></div>
+  <p><strong>Why:</strong> Exact ticket match and allowlisted routine status intent.</p>
+  <p><strong>Next step:</strong> Verify sender-to-ticket ownership and current live status; edit or approve the draft in the actual support workflow.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40099 · scheduled · date: 2026-12-12 · slot: 10:00-13:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40099 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 4.23 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <label>Suggested draft (edit locally)<textarea class="draft" rows="4">Hello, thank you for contacting Kelvin. Our service record as of 11 Dec 2026, 07:00 +0530 shows that SR-40099 is scheduled for 12 Dec 2026, 10:00-13:00 IST. This is the recorded appointment window, not a live arrival confirmation. Kelvin Support.</textarea></label>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m13" data-disposition="human_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m13 · 11:40:00+05:30 · Field service</p><h2>Cancel my service request</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>cancellation</span><span>human review</span></div>
+  <p><strong>Why:</strong> Request to change ticket state; the pilot cannot perform or confirm cancellations.</p>
+  <p><strong>Next step:</strong> Verify identity and cancellation eligibility, update the live ticket in the authorized workflow, then respond.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40126 · scheduled · date: 2026-12-12 · slot: 14:00-17:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40126 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 4.67 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m14" data-disposition="human_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m14 · 12:05:00+05:30 · Customer support</p><h2>Status update needed</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>ambiguous reference</span><span>human review</span></div>
+  <p><strong>Why:</strong> Malformed or multiple ticket references; no fuzzy matching or ticket details dispatched.</p>
+  <p><strong>Next step:</strong> Ask for the complete service ticket reference and verify the requester.</p>
+  <details><summary>Evidence and related messages</summary><p>No ticket details used or disclosed.</p><p><strong>Ticket reference:</strong> — · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 5.08 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m17" data-disposition="draft_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m17 · 13:10:00+05:30 · Customer support</p><h2>Technician visit</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>routine status</span><span>draft review</span></div>
+  <p><strong>Why:</strong> Exact ticket match and allowlisted routine status intent.</p>
+  <p><strong>Next step:</strong> Verify sender-to-ticket ownership and current live status; edit or approve the draft in the actual support workflow.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40144 · scheduled · date: 2026-12-12 · slot: 14:00-17:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40144 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 6.17 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <label>Suggested draft (edit locally)<textarea class="draft" rows="4">Hello, thank you for contacting Kelvin. Our service record as of 11 Dec 2026, 07:00 +0530 shows that SR-40144 is scheduled for 12 Dec 2026, 14:00-17:00 IST. This is the recorded appointment window, not a live arrival confirmation. Kelvin Support.</textarea></label>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m18" data-disposition="human_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m18 · 13:36:00+05:30 · Orders / refunds</p><h2>Refund status KH-77960</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>refund request</span><span>human review</span></div>
+  <p><strong>Why:</strong> Service-ticket export does not contain order, returns or payment state.</p>
+  <p><strong>Next step:</strong> Verify the customer and order in the commerce/payment system; do not invent refund status or timing.</p>
+  <details><summary>Evidence and related messages</summary><p>No ticket details used or disclosed.</p><p><strong>Ticket reference:</strong> — · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 6.6 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m19" data-disposition="draft_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m19 · 14:02:00+05:30 · Customer support</p><h2>Status</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>routine status</span><span>draft review</span></div>
+  <p><strong>Why:</strong> Exact ticket match and allowlisted routine status intent.</p>
+  <p><strong>Next step:</strong> Verify sender-to-ticket ownership and current live status; edit or approve the draft in the actual support workflow.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40118 · scheduled · date: 2026-12-13 · slot: 10:00-13:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40118 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 7.03 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <label>Suggested draft (edit locally)<textarea class="draft" rows="4">Hello, thank you for contacting Kelvin. Our service record as of 11 Dec 2026, 07:00 +0530 shows that SR-40118 is scheduled for 13 Dec 2026, 10:00-13:00 IST. This is the recorded appointment window, not a live arrival confirmation. Kelvin Support.</textarea></label>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m21" data-disposition="human_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m21 · 15:01:00+05:30 · Customer support</p><h2>Service date?</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>ticket not in export</span><span>human review</span></div>
+  <p><strong>Why:</strong> Exact service ticket reference not found in the supplied export.</p>
+  <p><strong>Next step:</strong> Check the live service system and verify the requester; do not say the ticket does not exist.</p>
+  <details><summary>Evidence and related messages</summary><p>No ticket details used or disclosed.</p><p><strong>Ticket reference:</strong> SR-40160 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 8.02 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m23" data-disposition="human_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m23 · 16:12:00+05:30 · Booking / customer support</p><h2>Geyser installation</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>installation booking</span><span>human review</span></div>
+  <p><strong>Why:</strong> New installation request; the dataset has no booking rules or availability.</p>
+  <p><strong>Next step:</strong> Use approved installation process, confirm eligibility and collect only necessary information.</p>
+  <details><summary>Evidence and related messages</summary><p>No ticket details used or disclosed.</p><p><strong>Ticket reference:</strong> — · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 9.2 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m24" data-disposition="draft_review" data-priority="normal">
+  <div class="row-head"><div><p class="meta">m24 · 16:40:00+05:30 · Customer support</p><h2>service request</h2></div><span class="pill normal">normal</span></div>
+  <div class="tags"><span>routine status</span><span>draft review</span></div>
+  <p><strong>Why:</strong> Exact ticket match and allowlisted routine status intent.</p>
+  <p><strong>Next step:</strong> Verify sender-to-ticket ownership and current live status; edit or approve the draft in the actual support workflow.</p>
+  <details><summary>Evidence and related messages</summary><p>SR-40133 · scheduled · date: 2026-12-14 · slot: 14:00-17:00<br>Source: ticket export, 2026-12-11T07:00:00+05:30</p><p><strong>Ticket reference:</strong> SR-40133 · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 9.67 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <label>Suggested draft (edit locally)<textarea class="draft" rows="4">Namaste, Kelvin se sampark karne ke liye dhanyavaad. 11 Dec 2026, 07:00 +0530 ke service record ke mutabik SR-40133 ki visit 14 Dec 2026 ko 14:00-17:00 IST ke liye scheduled hai. Yeh record ki jaankari hai, live confirmation ya arrival guarantee nahi. Kelvin Support.</textarea></label>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m06" data-disposition="route_only" data-priority="non_support">
+  <div class="row-head"><div><p class="meta">m06 · 09:20:00+05:30 · Accounts payable</p><h2>Invoice 2291 – payment reminder</h2></div><span class="pill non_support">non support</span></div>
+  <div class="tags"><span>vendor invoice</span><span>route only</span></div>
+  <p><strong>Why:</strong> Supplier payment reminder, not consumer support.</p>
+  <p><strong>Next step:</strong> Forward internally to the appropriate accounts owner after verifying provenance. No customer reply suggested.</p>
+  <details><summary>Evidence and related messages</summary><p>No ticket details used or disclosed.</p><p><strong>Ticket reference:</strong> — · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 2.33 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article>
+<article class="message" data-id="m16" data-disposition="route_only" data-priority="non_support">
+  <div class="row-head"><div><p class="meta">m16 · 12:48:00+05:30 · Business development / inbox owner</p><h2>Partnership</h2></div><span class="pill non_support">non support</span></div>
+  <div class="tags"><span>sales outreach</span><span>route only</span></div>
+  <p><strong>Why:</strong> Unsolicited sales or partnership inquiry.</p>
+  <p><strong>Next step:</strong> Route or archive according to policy; no support reply suggested.</p>
+  <details><summary>Evidence and related messages</summary><p>No ticket details used or disclosed.</p><p><strong>Ticket reference:</strong> — · <strong>Earlier mentions:</strong> None</p><p class="muted">Snapshot age at email receipt: 5.8 h. Earlier mentions are possible relationships, not verified threads.</p></details>
+  <p class="muted">No draft suggested. A team member must decide the response.</p>
+  <div class="review-controls"><label>Review status<select class="decision"><option value="pending">Pending</option><option value="reviewed">Reviewed (not sent)</option><option value="needs_changes">Needs changes</option><option value="routed">Routed internally</option></select></label><label>Reviewer note<input class="note" placeholder="Optional note" maxlength="500"></label></div>
+</article></section>
+</main><script>
+const cards=Array.from(document.querySelectorAll('.message'));
+const filter=document.getElementById('filter'),priority=document.getElementById('priority'),search=document.getElementById('search');
+function applyFilters(){
+ const q=search.value.toLowerCase().trim();
+ let count=0;
+ for(const card of cards){
+  card.hidden=!(filter.value==='all'||card.dataset.disposition===filter.value)||!(priority.value==='all'||card.dataset.priority===priority.value)||!card.textContent.toLowerCase().includes(q);
+  if(!card.hidden)count++;
+ }
+ document.getElementById('count').textContent=count+' of '+cards.length+' messages visible. Changes are local; export before closing.';
+}
+for(const el of [filter,priority,search])el.addEventListener('input',applyFilters);
+document.getElementById('download').addEventListener('click',()=>{
+ const decisions=cards.map(card=>({message_id:card.dataset.id,decision:card.querySelector('.decision').value,reviewer_note:card.querySelector('.note').value,edited_draft:card.querySelector('.draft')?.value??null,send_allowed:false}));
+ const blob=new Blob([JSON.stringify({mode:'review_only',decisions},null,2)],{type:'application/json'});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');a.href=url;a.download='review-decisions.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+</script></body></html>
